@@ -5,8 +5,8 @@ import { useState } from 'react';
 import './App.css'
 // import { Counter } from './components/Counter';
 // import { EffectDemo } from './components/EffectDemo';
-import { EffectTimer } from './components/EffectTimer';
-
+// import { EffectTimer } from './components/EffectTimer';
+import { UserList } from './components/UserList';
 
 function App() {
 
@@ -15,10 +15,7 @@ function App() {
   return (
     <>
       <h1>Contador uwu</h1>
-      <button onClick={()=> setShowTimer(!showTimer)} >
-        {showTimer ? 'Ocultar' : 'Mostrar'} timer
-      </button>
-      { showTimer && <EffectTimer /> }
+      <UserList/>
     </>
   )
 }
